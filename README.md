@@ -23,9 +23,7 @@ If `county_master.csv` is absent, the app attempts to download and build the dat
 - Methodology, source notes, and join audit
 - Online data build script and validation script
 
-## Important research limitations
 
-This is a best-effort student prototype, not a fully validated six-factor ranking. It targets 3,144 counties/county equivalents in the 50 states and DC. The automated data build uses a 2026 county indicator compilation plus ACS and Census CBP data. The education variable is an ACS age-25+ bachelor's-or-higher proxy, not the required County Health Rankings age-25–44 measure. The NOAA monthly 2015–2024 comfort-month count is not calculated because the required county-month source table is not in the compilation. The app does not invent either missing measure and excludes weather from its default score. Rent may use ACS gross rent as a labeled fallback where county ZORI is absent. Read `data_sources.md` and `data/processed/data_audit.csv` before interpreting scores.
 
 ## Project files
 
